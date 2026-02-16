@@ -1,0 +1,5 @@
+{
+  "name": "Greenhouse AI Capstone",
+  "description": "A simulation dashboard and code generator for an AI-Driven Bio-Regulated Greenhouse using Arduino. Features real-time plant stress calculation, VPD analysis, and generated C++ firmware.",
+  "requestFramePermissions": []
+}
